@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Illusions — heyman.ai</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header id="header">
+            <h1>Optical Illusions</h1>
+            <p class="subtitle">A curated collection of visual illusions — explore, interact, and understand how they work</p>
+        </header>
+
+        <div id="controls">
+            <div class="search-wrap">
+                <input type="text" id="search" placeholder="Search illusions..." autocomplete="off">
+                <button id="search-clear" class="hidden" aria-label="Clear search">&times;</button>
+            </div>
+            <div id="categories"></div>
+            <div id="stats"></div>
+        </div>
+
+        <div id="gallery"></div>
+    </div>
+
+    <!-- Detail modal -->
+    <div id="modal" class="hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-canvas-wrap">
+                    <canvas id="modal-canvas"></canvas>
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category"></span>
+                    <h2 class="modal-title"></h2>
+                    <p class="modal-description"></p>
+                    <div class="modal-explanation">
+                        <h3>How It Works</h3>
+                        <p class="modal-explanation-text"></p>
+                    </div>
+                    <div class="modal-controls"></div>
+                    <div class="modal-source"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

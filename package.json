@@ -1,0 +1,15 @@
+{
+  "name": "illusions",
+  "version": "1.0.0",
+  "description": "Interactive gallery of optical illusions with classifications and explanations",
+  "author": "Bill Heyman <bill@heyman.ai>",
+  "license": "MIT",
+  "homepage": "https://zebiv.com/illusions/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zebiv-code/illusions"
+  },
+  "scripts": {
+    "start": "npx serve web -l 3000"
+  }
+}
